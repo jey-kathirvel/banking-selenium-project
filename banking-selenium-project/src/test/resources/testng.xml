@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Banking Automation Suite" verbose="1" parallel="false">
+
+    <listeners>
+        <listener class-name="com.banking.listeners.TestListener"/>
+    </listeners>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         Login / Authentication Tests
+    ═══════════════════════════════════════════════════════════ -->
+    <test name="Login Tests">
+        <classes>
+            <class name="com.banking.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         Customer Management Tests
+    ═══════════════════════════════════════════════════════════ -->
+    <test name="Customer Tests">
+        <classes>
+            <class name="com.banking.tests.CustomerTest"/>
+        </classes>
+    </test>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         Account Management Tests
+    ═══════════════════════════════════════════════════════════ -->
+    <test name="Account Tests">
+        <classes>
+            <class name="com.banking.tests.AccountTest"/>
+        </classes>
+    </test>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         Transaction Tests (Deposit / Withdrawal / Transfer)
+    ═══════════════════════════════════════════════════════════ -->
+    <test name="Transaction Tests">
+        <classes>
+            <class name="com.banking.tests.TransactionTest"/>
+        </classes>
+    </test>
+
+</suite>

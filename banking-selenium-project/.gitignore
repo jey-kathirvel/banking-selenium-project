@@ -1,0 +1,22 @@
+# ── Maven ──────────────────────────────────────────────────
+target/
+*.class
+
+# ── IDE Files ───────────────────────────────────────────────
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.eclipse
+
+# ── Reports & Screenshots (generated at runtime) ────────────
+reports/
+screenshots/
+
+# ── OS Files ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ────────────────────────────────────────────────────
+*.log
